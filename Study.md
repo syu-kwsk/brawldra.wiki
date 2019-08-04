@@ -8,4 +8,5 @@
 [https://note.mu/heavenosk/n/n245b72973600](https://note.mu/heavenosk/n/n245b72973600)
 
 * Dart言語   
-[https://qiita.com/ycrack/items/03887b872378c06e3afe](https://qiita.com/ycrack/items/03887b872378c06e3afe)
+[https://qiita.com/ycrack/items/03887b872378c06e3afe](https://qiita.com/ycrack/items/03887b872378c06e3afe)   
+[https://dart.dev/guides/language/language-tour](https://dart.dev/guides/language/language-tour)
