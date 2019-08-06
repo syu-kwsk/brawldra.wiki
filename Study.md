@@ -12,4 +12,6 @@
 [https://dart.dev/guides/language/language-tour](https://dart.dev/guides/language/language-tour)
 * Android Studio    
 [https://developer.android.com/studio/install?hl=ja](https://developer.android.com/studio/install?hl=ja)   
-[https://symfoware.blog.fc2.com/blog-entry-2287.html](https://symfoware.blog.fc2.com/blog-entry-2287.html)
+[https://symfoware.blog.fc2.com/blog-entry-2287.html](https://symfoware.blog.fc2.com/blog-entry-2287.html)   
+* PATHを通す
+[https://qiita.com/Naggi-Goishi/items/2c49ea50602ea80bf015](https://qiita.com/Naggi-Goishi/items/2c49ea50602ea80bf015)
