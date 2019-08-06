@@ -34,3 +34,12 @@ source("package_installer.R")
 
 8/3 寄り道をテーマにスマホアプリケーションを開発することに変更   
 [よりみっちの構想](https://github.com/syu-kwsk/brawldra/issues/2#issue-476442121)
+
+8/6 Android Studio install
+###18.04LTS
+```shell
+sudo apt install openjdk-11-jdk   
+sudo apt-get install lib32z1 lib32ncurses5 libbz2-1.0:i386 lib32stdc++6
+```
+参考   
+[https://github.com/syu-kwsk/brawldra/wiki/Study](https://github.com/syu-kwsk/brawldra/wiki/Study)
