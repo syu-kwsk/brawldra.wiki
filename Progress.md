@@ -43,3 +43,7 @@ sudo apt-get install lib32z1 lib32ncurses5 libbz2-1.0:i386 lib32stdc++6
 ```
 参考   
 [https://github.com/syu-kwsk/brawldra/wiki/Study](https://github.com/syu-kwsk/brawldra/wiki/Study)
+     
+8/10 flutter install
++ android-studio, flutter のPATHを通した
++ [https://flutter.dev/docs/get-started/install/linux](https://flutter.dev/docs/get-started/install/linux)の「Set up your Android device」まで
