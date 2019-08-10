@@ -6,7 +6,8 @@
 * flutter とはなにか   
 [https://www.egao-inc.co.jp/programming/whats_flutter/](https://www.egao-inc.co.jp/programming/whats_flutter/)    
 [https://note.mu/heavenosk/n/n245b72973600](https://note.mu/heavenosk/n/n245b72973600)     
-[flutterのyoutube](https://www.youtube.com/flutterdev?source=post_page-----c5640c5f05b9----------------------)
+[flutterのyoutube](https://www.youtube.com/flutterdev?source=post_page-----c5640c5f05b9----------------------)    
+[flutterのinstall](https://flutter.dev/docs/get-started/install/linux)
 
 * Dart言語   
 [https://qiita.com/ycrack/items/03887b872378c06e3afe](https://qiita.com/ycrack/items/03887b872378c06e3afe)   
