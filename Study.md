@@ -14,4 +14,8 @@
 [https://developer.android.com/studio/install?hl=ja](https://developer.android.com/studio/install?hl=ja)   
 [https://symfoware.blog.fc2.com/blog-entry-2287.html](https://symfoware.blog.fc2.com/blog-entry-2287.html)   
 * PATHを通す   
-[https://qiita.com/Naggi-Goishi/items/2c49ea50602ea80bf015](https://qiita.com/Naggi-Goishi/items/2c49ea50602ea80bf015)
+[PATHを通すとは](https://qiita.com/Naggi-Goishi/items/2c49ea50602ea80bf015)     
+[PATHの設定の仕方がわかる](http://rnakato.hatenablog.jp/entry/2017/10/14/172350)
+[環境変数の読み込み順番](https://qiita.com/yunzeroin/items/480a3a677f78a57ac52f)    
+なんかとりあえず`~/.bashrc`の下らへんにあるところを`export PATH="$HOME/.rbenv/plugins/ruby-build/bin:/$HOME/android-studio/bin:$PATH"`に書き換えればうまくいった。     
+[.bashrc書き換えで事故ったとき](https://qiita.com/noraworld/items/4556f91bc31f641d187d)
