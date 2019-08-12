@@ -20,7 +20,8 @@
 [AndroidStudio 日本語化](https://ameblo.jp/metomorin/entry-12316440441.html)(studio64.vmoptionsのpass指定するのがてこずったでごわす)    
 [AndroidStudio 日本語化２](https://qiita.com/maccadoo/items/4ce153af005df3f48e8d)     
 [Androidstudioにdart, flutterをinstall](https://flutter.dev/docs/get-started/editor)    
-[Androidstudio エミュレータの使用](https://www.virment.com/create-virtual-machine-android-studio-ubuntu/)   
+[Androidstudio エミュレータの使用](https://www.virment.com/create-virtual-machine-android-studio-ubuntu/)     
+[Androidstudio desktopアプリ化](https://qiita.com/sacred-sanctuary/items/ebfa67412ede31fed8c5)  
 
 
 * PATHを通す   
