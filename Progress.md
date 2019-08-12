@@ -47,3 +47,11 @@ sudo apt-get install lib32z1 lib32ncurses5 libbz2-1.0:i386 lib32stdc++6
 8/10 flutter install
 + android-studio, flutter のPATHを通した
 + [https://flutter.dev/docs/get-started/install/linux](https://flutter.dev/docs/get-started/install/linux)の「Set up your Android device」まで
+
+8/12
++ androidstudio 実機でデモを動かす
++ androidstudio エミュレータでデモを動かす
++ androidstudio 日本語化
++ androidstudio flutter,dartのPlugin install
++ androidstudio desktopアプリ化
++ [https://flutter.dev/docs/get-started/codelab](https://flutter.dev/docs/get-started/codelab)の「What you’ll build in part 1」まで
