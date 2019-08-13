@@ -8,7 +8,8 @@
 [https://note.mu/heavenosk/n/n245b72973600](https://note.mu/heavenosk/n/n245b72973600)     
 [flutterの公式ドキュメント](https://flutter.dev/docs) **👈基本これに沿ってやってる**      
 [flutterのyoutube](https://www.youtube.com/flutterdev?source=post_page-----c5640c5f05b9----------------------)    
-[flutterのinstall](https://flutter.dev/docs/get-started/install/linux)
+[flutterのinstall](https://flutter.dev/docs/get-started/install/linux)        
+[DART/FLUTTER 入門+最強の勤怠アプリを作った話](https://adwd.github.io/dart-flutter-slide/#/) **👈おもしろかった**
 
 * Dart言語   
 [https://qiita.com/ycrack/items/03887b872378c06e3afe](https://qiita.com/ycrack/items/03887b872378c06e3afe)   
@@ -22,7 +23,9 @@
 [AndroidStudio 日本語化２](https://qiita.com/maccadoo/items/4ce153af005df3f48e8d)       
 [Androidstudioにdart, flutterをinstall](https://flutter.dev/docs/get-started/editor)    
 [Androidstudio エミュレータの使用](https://www.virment.com/create-virtual-machine-android-studio-ubuntu/)     
-[Androidstudio desktopアプリ化](https://qiita.com/sacred-sanctuary/items/ebfa67412ede31fed8c5)  
+[Androidstudio desktopアプリ化](https://qiita.com/sacred-sanctuary/items/ebfa67412ede31fed8c5)     
+[Androidstudio 環境設定１](https://www.youfit.co.jp/archives/446)     
+[Androidstudio 環境設定２](https://qiita.com/toshi-click/items/0223a6f8b50cf66c89f9) (ver.2のやつだけど、参考にはなった)
 
 
 * PATHを通す   
