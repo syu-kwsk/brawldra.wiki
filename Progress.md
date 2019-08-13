@@ -54,4 +54,9 @@ sudo apt-get install lib32z1 lib32ncurses5 libbz2-1.0:i386 lib32stdc++6
 + androidstudio 日本語化
 + androidstudio flutter,dartのPlugin install
 + androidstudio desktopアプリ化
-+ [https://flutter.dev/docs/get-started/codelab](https://flutter.dev/docs/get-started/codelab)の「What you’ll build in part 1」まで
++ [https://flutter.dev/docs/get-started/codelab](https://flutter.dev/docs/get-started/codelab)の「What you’ll build in part 1」まで        
+
+8/13
++ androidstudio 環境設定
++ androidstudio シンタクスハイライト
++ [https://flutter.dev/docs/get-started/codelab](https://flutter.dev/docs/get-started/codelab)の「Step 4: Create an infinite scrolling ListView」まで
