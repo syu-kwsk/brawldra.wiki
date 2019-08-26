@@ -29,7 +29,9 @@
 [Androidstudio エミュレータの使用](https://www.virment.com/create-virtual-machine-android-studio-ubuntu/)     
 [Androidstudio desktopアプリ化](https://qiita.com/sacred-sanctuary/items/ebfa67412ede31fed8c5)     
 [Androidstudio 環境設定１](https://www.youfit.co.jp/archives/446)     
-[Androidstudio 環境設定２](https://qiita.com/toshi-click/items/0223a6f8b50cf66c89f9) (ver.2のやつだけど、参考にはなった)
+[Androidstudio 環境設定２](https://qiita.com/toshi-click/items/0223a6f8b50cf66c89f9) (ver.2のやつだけど、参考にはなった)     
+[アプリアイコン作成１](https://qiita.com/k-nasa/items/33426af4d396b581c101)     
+[アプリアイコン作成２](https://note.mu/iiinaiii/n/nf8c54dc56da1#DcsX3)
 
 
 * PATHを通す   
