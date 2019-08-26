@@ -9,7 +9,8 @@
 [flutterの公式ドキュメント](https://flutter.dev/docs) **👈基本これに沿ってやってる**      
 [flutterのyoutube](https://www.youtube.com/flutterdev?source=post_page-----c5640c5f05b9----------------------)    
 [flutterのinstall](https://flutter.dev/docs/get-started/install/linux)        
-[DART/FLUTTER 入門+最強の勤怠アプリを作った話](https://adwd.github.io/dart-flutter-slide/#/) **👈おもしろかった**
+[DART/FLUTTER 入門+最強の勤怠アプリを作った話](https://adwd.github.io/dart-flutter-slide/#/) **👈おもしろかった**     
+[flutter studio](https://flutterstudio.app)
 
 * Dart言語   
 [https://qiita.com/ycrack/items/03887b872378c06e3afe](https://qiita.com/ycrack/items/03887b872378c06e3afe)   
