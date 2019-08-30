@@ -41,5 +41,5 @@
 なんかとりあえず`~/.bashrc`の下らへんにあるところを`export PATH="$HOME/.rbenv/plugins/ruby-build/bin:/$HOME/android-studio/bin:$PATH"`に書き換えればうまくいった。     
 [.bashrc書き換えで事故ったとき](https://qiita.com/noraworld/items/4556f91bc31f641d187d)
 
-* Firebase
+* Firebase      
 [Flutter アプリに Firebase を追加する](https://firebase.google.com/docs/flutter/setup?hl=ja)
