@@ -43,4 +43,5 @@
 [.bashrc書き換えで事故ったとき](https://qiita.com/noraworld/items/4556f91bc31f641d187d)
 
 * Firebase      
-[Flutter アプリに Firebase を追加する](https://firebase.google.com/docs/flutter/setup?hl=ja)
+[Flutter アプリに Firebase を追加する](https://firebase.google.com/docs/flutter/setup?hl=ja)     
+[はじめてみようfirebase](https://www.topgate.co.jp/firebase01-what-is-firebase)
