@@ -12,14 +12,14 @@
 [DART/FLUTTER 入門+最強の勤怠アプリを作った話](https://adwd.github.io/dart-flutter-slide/#/) **👈おもしろかった**     
 [flutter studio](https://flutterstudio.app)  
 [Flutterの動的ページを作る基礎的なお話](https://qiita.com/tasogarei/items/422faa4d33ad975377b9)         
-[Gridviewを柔軟にしたい](https://qiita.com/kotazuck/items/447c920ef9dbd438b940)
+[Gridviewを柔軟にしたい](https://qiita.com/kotazuck/items/447c920ef9dbd438b940)        
+[Widget一覧](https://qiita.com/coka__01/items/dedb569f6357f1b503fd)
 
 * Dart言語   
 [https://qiita.com/ycrack/items/03887b872378c06e3afe](https://qiita.com/ycrack/items/03887b872378c06e3afe)   
 [https://dart.dev/guides/language/language-tour](https://dart.dev/guides/language/language-tour)   
 [Flutter入門のためのDart入門](https://qiita.com/teradonburi/items/913fb8c311b9f2bdb1dd) (読んでないけど、めっちゃ役に立ちそう)      
-[Dartでfinalなメンバ変数を初期化する方法のまとめ](https://doitu.info/blog/5c10f5358dbc7a001af33ce5)        
-(Widget一覧)[https://qiita.com/coka__01/items/dedb569f6357f1b503fd]
+[Dartでfinalなメンバ変数を初期化する方法のまとめ](https://doitu.info/blog/5c10f5358dbc7a001af33ce5)
 
 
 * Android Studio    
